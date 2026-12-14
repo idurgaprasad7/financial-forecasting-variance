@@ -1,0 +1,4 @@
+category,actual_sales,budget_sales,var_to_budget,var_to_budget_pct,yoy_pct,actual_profit,budget_profit,margin_pct,miss_rank
+Furniture,1183593.0,1333144.0,-149551.0,-11.2,-6.8,-5455.0,54266.0,-0.5,1
+Technology,1518474.0,1435147.0,83327.0,5.8,11.1,210611.0,255816.0,13.9,2
+Office Supplies,1017897.0,840366.0,177531.0,21.1,27.2,136746.0,90446.0,13.4,3

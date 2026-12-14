@@ -1,0 +1,5 @@
+category,mape_seasonal_trend_pct,mape_seasonal_naive_pct,annual_error_seasonal_trend_pct,annual_error_seasonal_naive_pct
+Furniture,25.3,36.0,14.6,7.3
+Office Supplies,28.7,31.3,-22.6,-21.4
+Technology,19.5,27.7,-7.7,-10.0
+Total company,11.5,18.5,-4.7,-7.6
