@@ -2,7 +2,9 @@
 
 A month-end FP&A workflow on four years of retail sales (Superstore orders, 2009-2012): monthly actuals by product category, a 2012 budget, budget-vs-actual and year-over-year variance in SQL, driver commentary written from the numbers, a tested sales forecast for 2013, and an Excel variance report with live formulas and charts.
 
-**Tools:** SQL (SQLite: CTEs, `LAG`, running totals with window functions) · Python (pandas, NumPy) · Excel (openpyxl: formulas, conditional formatting, charts)
+**Tools:** SQL (SQLite: CTEs, `LAG`, running totals with window functions) · Python (pandas, NumPy) · Excel (openpyxl: formulas, conditional formatting, charts) · Tableau
+
+**Live dashboard:** [2012 actual vs budget vs forecast on Tableau Public](https://public.tableau.com/app/profile/durga.prasad.gundepalli/viz/FinancialForecastingandVariance2012/2012SalesBeatBudgetby3_1butProfitMissedby14_6FurnitureTurnedLoss-Making)
 
 ## Business questions
 1. Did 2012 hit budget on sales and profit, and which categories and months drove the gap?
@@ -36,7 +38,7 @@ A month-end FP&A workflow on four years of retail sales (Superstore orders, 2009
   - **Dashboard**: KPI tiles driven by formulas, driver commentary, and charts (monthly actual vs budget vs prior year; profit by category)
   - **Monthly Variance** and **Category Variance**: variance $ and % as live formulas, with red/green highlighting
   - **Forecast 2013** and **Forecast Backtest**
-- `reports/powerbi_model.xlsx`: clean `Actuals`, `Budget` and `Forecast` tables used as the Power BI data source
+- `reports/powerbi_model.xlsx`: clean `Actuals`, `Budget` and `Forecast` tables, ready to load into Power BI or Tableau
 - `reports/commentary.txt` and the CSV results of each SQL query
 
 ## How to run
